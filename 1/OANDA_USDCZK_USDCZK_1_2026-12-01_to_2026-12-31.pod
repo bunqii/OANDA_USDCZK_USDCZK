@@ -6,7 +6,7 @@
   "chunk_end": "2026-12-31",
   "parquet_file": "OANDA_USDCZK_USDCZK_1_2026-12-01_to_2026-12-31.parquet",
   "data_file": "OANDA_USDCZK_USDCZK_1_2026-12-01_to_2026-12-31.parquet",
-  "row_count": 6375,
+  "row_count": 7969,
   "first_candle": {
     "time": 1796083200,
     "Time": "2026-12-01T00:00:00.000000000Z",
@@ -17,16 +17,16 @@
     "volume": 127
   },
   "last_candle": {
-    "time": 1796639820,
-    "Time": "2026-12-07T10:37:00.000000000Z",
-    "open": 22.4711,
-    "high": 22.4742,
-    "low": 22.4711,
-    "close": 22.47415,
-    "volume": 101
+    "time": 1796735820,
+    "Time": "2026-12-08T13:17:00.000000000Z",
+    "open": 22.5699,
+    "high": 22.57475,
+    "low": 22.5699,
+    "close": 22.57395,
+    "volume": 97
   },
   "csv_file": "OANDA_USDCZK_USDCZK_1_2026-12-01_to_2026-12-31.parquet",
-  "csv_row_count": 6375,
+  "csv_row_count": 7969,
   "csv_first_candle": {
     "time": 1796083200,
     "Time": "2026-12-01T00:00:00.000000000Z",
@@ -37,17 +37,17 @@
     "volume": 127
   },
   "csv_last_candle": {
-    "time": 1796639820,
-    "Time": "2026-12-07T10:37:00.000000000Z",
-    "open": 22.4711,
-    "high": 22.4742,
-    "low": 22.4711,
-    "close": 22.47415,
-    "volume": 101
+    "time": 1796735820,
+    "Time": "2026-12-08T13:17:00.000000000Z",
+    "open": 22.5699,
+    "high": 22.57475,
+    "low": 22.5699,
+    "close": 22.57395,
+    "volume": 97
   },
   "status": "VERIFIED_PARTIAL",
-  "verified_at": "2026-12-07T10:38:50.000000000Z",
-  "generated_at": "2026-12-07T10:38:50.000000000Z",
+  "verified_at": "2026-12-08T13:18:28.000000000Z",
+  "generated_at": "2026-12-08T13:18:28.000000000Z",
   "download_request": {
     "total_api_blocks_in_run": 1,
     "chunk_api_blocks": 1,
@@ -55,8 +55,8 @@
     "permanent_error_details": [],
     "all_block_outcomes": [
       {
-        "from": "2026-12-04T21:54:00Z",
-        "to": "2026-12-07T10:38:00Z",
+        "from": "2026-12-07T10:32:00Z",
+        "to": "2026-12-08T13:18:00Z",
         "code": 200,
         "msg": "OK"
       }
